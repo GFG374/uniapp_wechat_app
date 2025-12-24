@@ -1,0 +1,73 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#FFF0F5",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#FFF0F5"
+      }
+    },
+    {
+      "path": "pages/blindbox/index",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#FFF5F8",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#FFF5F8"
+      }
+    },
+    {
+      "path": "pages/foods/index",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#FFF5F8",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#FFF5F8"
+      }
+    },
+    {
+      "path": "pages/history/index",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#FFF5F8",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#FFF5F8"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#FFF5F8",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#FFF5F8"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "",
+    "navigationBarBackgroundColor": "#FFF5F8",
+    "backgroundColor": "#FFF5F8"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#C7A6B4",
+    "selectedColor": "#FF6FA3",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/blindbox/index", "text": "盲盒" },
+      { "pagePath": "pages/foods/index", "text": "菜品" },
+      { "pagePath": "pages/history/index", "text": "历史" },
+      { "pagePath": "pages/mine/index", "text": "我的" }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "usingComponents": {
+    "van-empty": "/wxcomponents/vant/empty/index",
+    "van-cell": "/wxcomponents/vant/cell/index",
+    "van-cell-group": "/wxcomponents/vant/cell-group/index",
+    "van-button": "/wxcomponents/vant/button/index"
+  }
+}

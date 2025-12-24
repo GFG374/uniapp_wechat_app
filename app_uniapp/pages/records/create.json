@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "van-field": "/wxcomponents/vant/field/index",
+    "van-button": "/wxcomponents/vant/button/index"
+  }
+}
